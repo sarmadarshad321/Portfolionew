@@ -20,10 +20,10 @@ export function Experience() {
         eyebrow="Experience"
         title={
           <>
-            Where I’ve shipped, <span className="text-muted">and what changed.</span>
+            My Professional Journey
           </>
         }
-        description="Four roles across fintech, communications, HR SaaS and government — each with outcomes I can point to."
+        description="My experience working on projects across different industries, building solutions and improving my skills."
       />
 
       <ol ref={listRef} className="relative space-y-4 md:space-y-6">

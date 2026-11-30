@@ -63,7 +63,7 @@ const intents: { keys: string[]; answer: () => Omit<Msg, "id" | "from"> }[] = [
     keys: ["education", "degree", "university", "study", "certif"],
     answer: () => ({
       text: "Bachelor of Computer Science, Iqra University (2020–2023). Certifications include React Advanced Patterns, Node.js Performance Optimization and Docker & Kubernetes Fundamentals.",
-      link: { href: "#about", label: "More about Mahad" },
+      link: { href: "#about", label: "More about Sarmad" },
     }),
   },
 ];
@@ -75,8 +75,8 @@ function reply(input: string): Omit<Msg, "id" | "from"> {
   const hit = intents.find((i) => i.keys.some((k) => q.includes(k)));
   return (
     hit?.answer() ?? {
-      text: "I can answer questions about skills, experience, projects, impact, education or how to get in touch. For anything else, Mahad is happy to reply by email.",
-      link: { href: `mailto:${profile.email}`, label: "Email Mahad" },
+      text: "I can answer questions about skills, experience, projects, impact, education or how to get in touch. For anything else, Sarmad is happy to reply by email.",
+      link: { href: `mailto:${profile.email}`, label: "Email Sarmad" },
     }
   );
 }
@@ -125,7 +125,7 @@ export default function Assistant() {
         {open && (
           <motion.div
             role="dialog"
-            aria-label="Quick answers about Mahad"
+            aria-label="Quick answers about Sarmad"
             initial={{ opacity: 0, y: 16, scale: 0.96 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 16, scale: 0.96 }}

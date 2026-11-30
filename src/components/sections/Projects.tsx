@@ -37,7 +37,7 @@ function ProjectCard({ project, onOpen, large }: { project: Project; onOpen: () 
             decoding="async"
             width={811}
             height={599}
-            className={`absolute inset-0 h-full w-full object-cover object-top transition-transform duration-700 ease-out-expo group-hover:scale-[1.04] ${
+            className={`absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 ease-out-expo group-hover:scale-[1.04] ${
               large ? "lg:static lg:h-auto lg:rounded-xl lg:shadow-2xl lg:ring-1 lg:ring-line-strong group-hover:lg:scale-[1.02]" : ""
             }`}
           />
@@ -127,10 +127,10 @@ export function Projects() {
         eyebrow="Projects"
         title={
           <>
-            Selected work, <span className="text-muted">live and open source.</span>
+            My Recent Work
           </>
         }
-        description={`${projects.length} full-stack applications — every one deployed with public source on GitHub. Open any card for the case study.`}
+        description="A collection of projects showcasing my skills, experience, and passion for building practical web applications."
         action={
           <ButtonLink
             href={profile.github}

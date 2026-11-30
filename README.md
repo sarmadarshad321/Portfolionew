@@ -1,4 +1,4 @@
-# Syed Mahad Hussaini — Portfolio
+# Syed Sarmad Arshad Hussaini — Portfolio
 
 Personal portfolio for a Full Stack Developer (MERN, Next.js, TypeScript). Dark-first premium design with a bento-grid layout, light theme, subtle motion and full keyboard / screen-reader support.
 

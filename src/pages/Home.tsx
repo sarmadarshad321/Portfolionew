@@ -3,9 +3,7 @@ import { About } from "../components/sections/About";
 import { Contact } from "../components/sections/Contact";
 import { Experience } from "../components/sections/Experience";
 import { Hero } from "../components/sections/Hero";
-import { Impact } from "../components/sections/Impact";
 import { Projects } from "../components/sections/Projects";
-import { Services } from "../components/sections/Services";
 import { Skills } from "../components/sections/Skills";
 import { track } from "../lib/analytics";
 
@@ -29,9 +27,7 @@ export default function Home({ scrollTo }: { scrollTo?: string }) {
       <About />
       <Skills />
       <Experience />
-      <Impact />
       <Projects />
-      <Services />
       <Contact />
     </>
   );

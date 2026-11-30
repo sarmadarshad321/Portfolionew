@@ -25,13 +25,13 @@ const S = "text-emerald-600 dark:text-emerald-300"; // string
 const K = "text-sky-700 dark:text-sky-300"; // key
 const P = "text-muted"; // punctuation
 const codeLines: Tok[][] = [
-  [["const ", "text-fuchsia-700 dark:text-fuchsia-300"], ["mahad", "text-fg"], [" = {", P]],
+  [["const ", "text-fuchsia-700 dark:text-fuchsia-300"], ["sarmad", "text-fg"], [" = {", P]],
   [["  role", K], [": ", P], ['"Full Stack Developer"', S], [",", P]],
   [["  stack", K], [": [", P], ['"MongoDB"', S], [", ", P], ['"Express"', S], [", ", P], ['"React"', S], [", ", P], ['"Node"', S], ["],", P]],
-  [["  also", K], [": [", P], ['"Next.js"', S], [", ", P], ['"TypeScript"', S], [", ", P], ['"Angular"', S], ["],", P]],
-  [["  cloud", K], [": [", P], ['"AWS"', S], [", ", P], ['"Docker"', S], [", ", P], ['"Kubernetes"', S], ["],", P]],
-  [["  shipped", K], [": ", P], ["15", "text-amber-600 dark:text-amber-300"], [", ", P], ["// production apps", "text-subtle italic"]],
-  [["  cares", K], [": ", P], ['"scalable · secure · reliable"', S], [",", P]],
+  [["  also", K], [": [", P], ['"Next.js"', S], [", ", P], ['"TypeScript"', S], [", ", P], ['"Tailwind CSS"', S], ["],", P]],
+  [["  tools", K], [": [", P], ['"Git"', S], [", ", P], ['"GitHub"', S], [", ", P], ['"Docker"', S], ["],", P]],
+  [["  learning", K], [": ", P], ['"Backend & System Design"', S], [",", P]],
+  [["  cares", K], [": ", P], ['"scalable · clean · maintainable"', S], [",", P]],
   [["};", P]],
 ];
 
@@ -51,7 +51,7 @@ function CodeCard() {
         <Avatar src={profile.avatar} alt={`Portrait of ${profile.name}`} initials={profile.initials} className="size-14 text-lg" />
         <div className="min-w-0">
           <p className="truncate font-semibold">{profile.name}</p>
-          <p className="truncate text-sm text-muted">Full Stack Engineer · RECV (FinTech)</p>
+          <p className="truncate text-sm text-muted">MERN Stack Developer</p>
         </div>
       </div>
 
@@ -102,15 +102,13 @@ export function Hero() {
             variants={item}
             className="mt-7 text-[2.6rem] leading-[1.02] font-semibold tracking-[-0.04em] text-balance sm:text-6xl lg:text-7xl"
           >
-            <span className="text-gradient">Full stack engineer building </span>
-            <span className="text-accent-gradient">fast, reliable</span>
-            <span className="text-gradient"> products.</span>
+            <span className="text-gradient">Full Stack Developer </span>
+            <span className="text-accent-gradient">building modern</span>
+            <span className="text-gradient"> web applications.</span>
           </motion.h1>
 
           <motion.p variants={item} className="mt-6 max-w-xl text-lg leading-relaxed text-pretty text-muted">
-            I’m <strong className="font-medium text-fg">{profile.name}</strong>, a MERN-stack specialist with 3+ years
-            shipping 15+ production applications that serve 50,000+ users — from fintech dashboards to real-time
-            communication platforms.
+            I'm <strong className="font-medium text-fg">Syed Sarmad Arshad Hussaini</strong>, a <strong className="font-medium text-fg">MERN Stack Developer</strong> passionate about building scalable web applications and creating impactful digital solutions across multiple industries.
           </motion.p>
 
           <motion.div variants={item} className="mt-9 flex flex-wrap items-center gap-3">
@@ -120,7 +118,7 @@ export function Hero() {
             </ButtonLink>
             <ButtonLink
               href={profile.resume}
-              download="Syed-Mahad-Hussaini-Resume.pdf"
+              download="Syed-Sarmad-Arshad-Hussaini-Resume.pdf"
               variant="secondary"
               size="lg"
               onClick={() => track("resume_download", { from: "hero" })}
@@ -177,7 +175,7 @@ export function Hero() {
           <motion.li key={s.label} variants={item}>
             <BentoCard className="h-full p-5 sm:p-6">
               <p className="text-3xl font-semibold tracking-tight sm:text-4xl">
-                <CountUp value={s.value} suffix={s.suffix} decimals={"decimals" in s ? s.decimals : 0} />
+                <CountUp value={s.value} suffix={s.suffix} decimals={(s as any).decimals ?? 0} />
               </p>
               <p className="mt-2 text-sm leading-snug text-muted">{s.label}</p>
             </BentoCard>

@@ -69,7 +69,7 @@ export function Footer() {
                   onClick={() => track("social_click", { platform: "linkedin", from: "footer" })}
                   className="inline-flex items-center gap-2 text-muted transition-colors hover:text-fg"
                 >
-                  <LinkedInIcon className="size-4" /> in/mahad-arshad
+                  <LinkedInIcon className="size-4" /> in/syedsarmadarshad
                 </a>
               </li>
             </ul>

@@ -1,4 +1,4 @@
-import { AnimatePresence, motion } from "framer-motion";
+﻿import { AnimatePresence, motion } from "framer-motion";
 import { AlertCircle, ArrowUpRight, Check, CheckCircle2, Copy, Loader2, Mail, MapPin, Phone, Send } from "lucide-react";
 import { useId, useState, type ChangeEvent, type FormEvent, type ReactNode } from "react";
 import { profile } from "../../data/profile";
@@ -129,7 +129,7 @@ export function Contact() {
   const channels = [
     { Icon: Mail, label: "Email", value: profile.email, href: `mailto:${profile.email}`, extra: <CopyEmail /> },
     { Icon: Phone, label: "Phone", value: profile.phone, href: profile.phoneHref },
-    { Icon: MapPin, label: "Location", value: `${profile.location} · ${profile.timezone}` },
+    { Icon: MapPin, label: "Location", value: `${profile.location} Â· ${profile.timezone}` },
   ];
 
   return (
@@ -139,10 +139,10 @@ export function Contact() {
         eyebrow="Contact"
         title={
           <>
-            Let’s build something <span className="text-accent-gradient">reliable.</span>
+            Let's Build Something <span className="text-accent-gradient">Together.</span>
           </>
         }
-        description="Hiring for a full-stack or tech-lead role, or need a hand with a product? Send a note — I usually reply within one business day."
+        description="Have a project in mind or looking for a skilled developer? Let's connect and create something great."
       />
 
       <div className="grid grid-cols-1 gap-3 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.35fr)]">
@@ -172,7 +172,7 @@ export function Contact() {
 
           <div className="grid grid-cols-2 gap-3">
             {[
-              { label: "LinkedIn", sub: "in/mahad-arshad", href: profile.linkedin, Icon: LinkedInIcon },
+              { label: "LinkedIn", sub: "in/syedsarmadarshad", href: profile.linkedin, Icon: LinkedInIcon },
               { label: "GitHub", sub: `@${profile.githubUser}`, href: profile.github, Icon: GitHubIcon },
             ].map(({ label, sub, href, Icon }) => (
               <BentoCard
@@ -220,8 +220,8 @@ export function Contact() {
                   <span className="grid size-16 place-items-center rounded-full bg-accent-soft text-accent">
                     <CheckCircle2 className="size-8" aria-hidden="true" />
                   </span>
-                  <h3 className="mt-6 text-2xl font-semibold">Message sent — thank you!</h3>
-                  <p className="mt-2 max-w-sm text-muted">I’ve received your note and will get back to you at the email you provided.</p>
+                  <h3 className="mt-6 text-2xl font-semibold">Message sent â€” thank you!</h3>
+                  <p className="mt-2 max-w-sm text-muted">Iâ€™ve received your note and will get back to you at the email you provided.</p>
                   <Button variant="secondary" className="mt-8" onClick={() => setStatus("idle")}>
                     Send another message
                   </Button>
@@ -255,7 +255,7 @@ export function Contact() {
                     </Field>
                   </div>
                   <Field label="Subject" id={`${uid}-subject`} error={errors.subject}>
-                    <input {...aria("subject")} type="text" placeholder="Senior full-stack role at …" value={values.subject} onChange={onChange} required />
+                    <input {...aria("subject")} type="text" placeholder="Senior full-stack role at â€¦" value={values.subject} onChange={onChange} required />
                   </Field>
                   <Field
                     label="Message"
@@ -285,7 +285,7 @@ export function Contact() {
                       >
                         <span className="flex items-start gap-2">
                           <AlertCircle className="mt-0.5 size-4 shrink-0 text-red-500" aria-hidden="true" />
-                          The message couldn’t be delivered. Your text is still here — you can send it by email instead.
+                          The message couldnâ€™t be delivered. Your text is still here â€” you can send it by email instead.
                         </span>
                         <ButtonLink href={mailtoFallback(values, profile.email)} size="sm" variant="secondary" className="shrink-0">
                           <Mail className="size-4" aria-hidden="true" /> Email instead
@@ -301,7 +301,7 @@ export function Contact() {
                     <Button type="submit" size="lg" disabled={status === "sending"} aria-busy={status === "sending"}>
                       {status === "sending" ? (
                         <>
-                          <Loader2 className="size-4 animate-spin" aria-hidden="true" /> Sending…
+                          <Loader2 className="size-4 animate-spin" aria-hidden="true" /> Sendingâ€¦
                         </>
                       ) : (
                         <>
@@ -319,3 +319,7 @@ export function Contact() {
     </section>
   );
 }
+
+
+
+

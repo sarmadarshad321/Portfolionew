@@ -48,10 +48,10 @@ export function Skills() {
           eyebrow="Skills"
           title={
             <>
-              A full-stack toolkit, <span className="text-muted">used in production.</span>
+              Technologies I Work With <span className="text-muted">for modern web applications.</span>
             </>
           }
-          description="The core stack I reach for daily, and the wider set of tools I’ve shipped with across fintech, HR, communication and government projects."
+          description="The tools and technologies I use to build modern web applications across different projects."
         />
       </div>
 

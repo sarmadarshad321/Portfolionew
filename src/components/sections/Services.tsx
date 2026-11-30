@@ -1,4 +1,4 @@
-import { ArrowRight, BarChart3, Check, Cloud, Gauge, Layers, Radio, Server, type LucideIcon } from "lucide-react";
+import { ArrowRight, BarChart3, Check, Cloud, Layers, Server, type LucideIcon } from "lucide-react";
 import { services } from "../../data/profile";
 import { BentoCard } from "../ui/BentoCard";
 import { ButtonLink } from "../ui/Button";
@@ -8,10 +8,8 @@ import { SectionHeading } from "../ui/SectionHeading";
 const icons: Record<(typeof services)[number]["icon"], LucideIcon> = {
   layers: Layers,
   server: Server,
-  gauge: Gauge,
   cloud: Cloud,
-  radio: Radio,
-  chart: BarChart3,
+  palette: BarChart3,
 };
 
 export function Services() {

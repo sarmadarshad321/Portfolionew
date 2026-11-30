@@ -5,7 +5,7 @@ import { buttonClass } from "../components/ui/Button";
 
 export default function NotFound() {
   useEffect(() => {
-    document.title = "Page not found — Syed Mahad Hussaini";
+    document.title = "Page not found — Syed Sarmad Arshad Hussaini";
     const robots = document.createElement("meta");
     robots.name = "robots";
     robots.content = "noindex";

@@ -24,8 +24,8 @@ export class ErrorBoundary extends Component<Props, State> {
             <h1 className="mt-4 text-3xl font-semibold tracking-tight">This page hit an unexpected error.</h1>
             <p className="mt-3 text-muted">
               Refreshing usually fixes it. You can also reach me directly at{" "}
-              <a className="text-accent underline" href="mailto:mahadarshad214@gmail.com">
-                mahadarshad214@gmail.com
+              <a className="text-accent underline" href="mailto:syedsarmad4903@gmail.com">
+                syedsarmad4903@gmail.com
               </a>
               .
             </p>

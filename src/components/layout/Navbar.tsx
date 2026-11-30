@@ -117,7 +117,7 @@ export function Navbar() {
             <ThemeToggle />
             <a
               href={profile.resume}
-              download="Syed-Mahad-Hussaini-Resume.pdf"
+              download="Syed-Sarmad-Arshad-Hussaini-Resume.pdf"
               onClick={() => track("resume_download", { from: "nav" })}
               className={buttonClass("primary", "sm", "hidden sm:inline-flex")}
             >
@@ -170,7 +170,7 @@ export function Navbar() {
               </ul>
               <a
                 href={profile.resume}
-                download="Syed-Mahad-Hussaini-Resume.pdf"
+                download="Syed-Sarmad-Arshad-Hussaini-Resume.pdf"
                 onClick={() => {
                   track("resume_download", { from: "mobile-menu" });
                   setOpen(false);
